@@ -1,6 +1,6 @@
-**Note: This wiki is for the `dev branch` currently being developed.**
+## Welcome to the vue-example-project wiki!
 
-# Welcome to the vue-example-project wiki!
+> **Note: This wiki is for the `dev branch` currently being developed.**
 
 The following project aims to provide a scalable, production-ready example and wiki (to fully explain each part of the project):
 
