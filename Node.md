@@ -1,5 +1,3 @@
-# Node
-
 ## Why Node 8?
 
 _Node 8_ is in LTS now and ships with _NPM 5_ which is much faster (which means you don't have to use `yarn` anymore).
