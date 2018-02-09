@@ -5,3 +5,18 @@ $ sudo npm install -g vue-cli  # Install vue-cli globally.
 $ vue init pwa example-vue-project # Init a project based on PWA template.
 ```
 > Note: If you've already installed the cli before and when you init a new project you get the message: `A newer version of vue-cli is available`, then ctrl+c at the prompt and then: `sudo npm install vue-cli -g` to update (re-install) vue-cli to the latest version.
+
+Here's what you'll enter on the prompts:
+
+```
+? Project name example-vue-project
+? Project short name: fewer than 12 characters to not be truncated on homescreens (default: same as name) example-vue
+? Project description A Vue.js project
+? Author David Graham <prograhammer@gmail.com>
+? Vue build runtime
+? Install vue-router? Yes
+? Use ESLint to lint your code? Yes
+? Pick an ESLint preset Standard
+? Setup unit tests with Karma + Mocha? Yes
+? Setup e2e tests with Nightwatch? Yes
+```
