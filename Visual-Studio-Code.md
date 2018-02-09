@@ -20,4 +20,39 @@ VS Code provides two different scopes for settings:
 * User: These settings apply globally to any instance of VS Code you open. 
 * Workspace: These settings are stored inside your workspace in a .vscode folder and only apply when the workspace is opened. Settings defined on this scope override the user scope. 
 
- 
+I've added a `.vscode` folder to the project to hold the workspace settings. There are actually two files located there. The `settings.json` file to hold the settings for the project and the `extensions.json` file to hold the [recommended extensions](https://code.visualstudio.com/docs/editor/extension-gallery#_workspace-recommended-extensions) for a project.
+
+### Key Binding
+
+If there are some key shortcuts you want to change, it's super easy. Go to `File > Preferences > Keyboard Shortcuts` and then search for the command you want to change. You'll also see a link under the search bar `For advanced customizations open and edit keybindings.json`. This will open up a .json file for you to add bindings and you'll see a list of defaults open in a tab to your left called "Default Keybindings".
+
+For example, I like to have a more simplified "copy line down" command and use `ctrl+d` to duplicate a line downwards:
+
+**~/.config/Code/User/keybindings.json**
+
+```js
+// Place your key bindings in this file to overwrite the defaults
+[
+    {
+        "key": "ctrl+d",
+        "command": "editor.action.copyLinesDownAction",
+        "when": "editorTextFocus && !editorReadonly"
+    }
+]
+
+```
+
+### Searching Node Modules
+
+In `settings.json` you'll notice this:
+
+```js
+// When you hit ctrl+e to search, you don't want node_modules to be included.
+"search.exclude": {
+    "**/.git": true,
+    "**/node_modules": true,
+    "**/tmp": true
+}
+```
+
+However, sometimes you need to jump to a package in your node_modules folder or search for a file there. You can do this with another extension: [Search Node Modules](https://marketplace.visualstudio.com/items?itemName=jasonnutter.search-node-modules). This has already been added to the recommended extensions file `extensions.json` as mentioned earlier. After you have it installed, to use it simple hit `ctrl+shift+p` then type to search for the package "search node_modules" and hit enter (or use the default shortcut of `ctrl+n` followed by `ctrl+k`). The first search is for the package name and then after that another box appears to search for any files/folders within.
