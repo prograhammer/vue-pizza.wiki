@@ -5,3 +5,5 @@
 * [Vue-Cli](https://github.com/prograhammer/vue-example-project/wiki/Vue-Cli)
   * [Install Vue-Cli](https://github.com/prograhammer/vue-example-project/wiki/Vue-Cli#install-vue-cli)
 * [Visual Studio Code](https://github.com/prograhammer/vue-example-project/wiki/Visual-Studio-Code)
+  * [Advantages](https://github.com/prograhammer/vue-example-project/wiki/Visual-Studio-Code#advantages)
+  * [Setting Up](https://github.com/prograhammer/vue-example-project/wiki/Visual-Studio-Code#setting-up)
