@@ -3,7 +3,7 @@
 Here are some reasons why [VSCode](https://github.com/Microsoft/vscode) is my preferred editor (over Sublime Text 3 or Atom):
 
 - It's open source. Sublime Text 3 is not (and that's not a bad thing for software, but it's nice to have an open source editor).  
-- It can (handle large files)[https://github.com/Microsoft/vscode/issues/30180].
+- It can [handle large files](https://github.com/Microsoft/vscode/issues/30180).
 - File explorer is built in and extensions are super easy to manage.
 - Built-in Markdown support (editing and preview).
 - Built-in TypeScript support (Microsoft are the creators of TypeScript).
