@@ -1,7 +1,7 @@
 * [Installation](https://github.com/prograhammer/vue-example-project/wiki/Installation)
 * [Node](https://github.com/prograhammer/vue-example-project/wiki/Node)
   * [Why Node 8?](https://github.com/prograhammer/vue-example-project/wiki/Node#why-node-8)
-  * [Install Node 8 and NPM 6](https://github.com/prograhammer/vue-example-project/wiki/Node#install-node-8-and-npm-5)
+  * [Install Node 8 and NPM 6](https://github.com/prograhammer/vue-example-project/wiki/Node#install-node-8-and-npm-6)
 * [Vue-Cli](https://github.com/prograhammer/vue-example-project/wiki/Vue-Cli)
   * [Install Vue-Cli](https://github.com/prograhammer/vue-example-project/wiki/Vue-Cli#install-vue-cli)
 * [Visual Studio Code](https://github.com/prograhammer/vue-example-project/wiki/Visual-Studio-Code)
