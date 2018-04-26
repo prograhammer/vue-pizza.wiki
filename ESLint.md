@@ -10,6 +10,10 @@ Vue also has some recommended rules that you can add via the [eslint-plugin-vue]
 $ npm install --save-dev eslint-plugin-vue
 ```
 
+#### Visual Studio Code
+
+Make sure you have added the [ESLint extension for VS Code](https://marketplace.visualstudio.com/items?itemName=dbaeumer.vscode-eslint). See the Visual Studio Code page of this wiki for more info.
+
 ### Ignore File
 
 You can tell ESLint to [ignore specific files and directories](http://eslint.org/docs/user-guide/configuring.html#ignoring-files-and-directories) by using an `.eslintignore` file in your project's root directory. The ignore pattern works just like .gitignore does:
