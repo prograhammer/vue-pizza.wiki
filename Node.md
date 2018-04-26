@@ -1,6 +1,6 @@
 ## Why Node 8?
 
-_Node 8_ is in LTS now and ships with _NPM 5_ which is much faster (which means you don't have to use `yarn` anymore).
+_Node 8_ is in LTS now and ships with _NPM 5_ (see below to update to _NPM 6_) which is much faster (which means you don't have to use `yarn` anymore).
 
 ## Install Node 8 and NPM 6
 
