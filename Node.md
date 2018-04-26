@@ -14,3 +14,5 @@ The nodejs package contains the nodejs binary as well as npm, so you don't need 
 ```shell
 $ sudo apt-get install -y build-essential
 ```
+
+> Update: It looks like NPM 6.0 is out! Update it with: `sudo npm i -g npm`
