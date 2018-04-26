@@ -22,6 +22,8 @@ VS Code provides two different scopes for settings:
 
 I've added a `.vscode` folder to the project to hold the workspace settings. There are actually two files located there. The `settings.json` file to hold the settings for the project and the `extensions.json` file to hold the [recommended extensions](https://code.visualstudio.com/docs/editor/extension-gallery#_workspace-recommended-extensions) for a project.
 
+> Make sure you grab these files from this example project for your own project. They are important. For example, the `settings.json` file has some important settings for ESLint that it needs to function properly. 
+
 ### Key Binding
 
 If there are some key shortcuts you want to change, it's super easy. Go to `File > Preferences > Keyboard Shortcuts` and then search for the command you want to change. You'll also see a link under the search bar `For advanced customizations open and edit keybindings.json`. This will open up a .json file for you to add bindings and you'll see a list of defaults open in a tab to your left called "Default Keybindings".
