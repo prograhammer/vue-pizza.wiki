@@ -12,7 +12,7 @@ $ npm install --save-dev eslint-plugin-vue
 
 #### Visual Studio Code
 
-Make sure you have added the [ESLint extension for VS Code](https://marketplace.visualstudio.com/items?itemName=dbaeumer.vscode-eslint). See the Visual Studio Code page of this wiki for more info.
+Make sure you have added the [ESLint extension for VS Code](https://marketplace.visualstudio.com/items?itemName=dbaeumer.vscode-eslint). See the [Visual Studio Code page](https://github.com/prograhammer/vue-example-project/wiki/Visual-Studio-Code) of this wiki for more info.
 
 ### Ignore File
 
