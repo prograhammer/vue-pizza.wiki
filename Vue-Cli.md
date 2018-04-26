@@ -24,6 +24,6 @@ Here's what you'll enter on the prompts:
 Then install the packages:
 
 ```
-cd vue-example-project
-npm install
+$ cd vue-example-project
+$ npm install
 ```
