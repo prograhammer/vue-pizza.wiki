@@ -20,3 +20,10 @@ Here's what you'll enter on the prompts:
 ? Setup unit tests with Karma + Mocha? Yes
 ? Setup e2e tests with Nightwatch? Yes
 ```
+
+Then install the packages:
+
+```
+cd vue-example-project
+npm install
+```
