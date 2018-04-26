@@ -9,8 +9,8 @@ $ vue init pwa vue-example-project # Init a project based on PWA template.
 Here's what you'll enter on the prompts:
 
 ```
-? Project name example-vue-project
-? Project short name: fewer than 12 characters to not be truncated on homescreens (default: same as name) example-vue
+? Project name vue-example-project
+? Project short name: fewer than 12 characters to not be truncated on homescreens (default: same as name) vue-example
 ? Project description A Vue.js project
 ? Author David Graham <prograhammer@gmail.com>
 ? Vue build runtime
