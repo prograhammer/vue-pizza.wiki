@@ -52,3 +52,38 @@ const router = new Router({
   }))
 })
 ```
+
+### Build Config AssetsPublicPath
+
+```js
+// ...
+
+module.exports = {
+  build: {
+    env: require('./prod.env'),
+    index: path.resolve(__dirname, '../dist/index.html'),
+    assetsRoot: path.resolve(__dirname, '../dist'),
+    assetsSubDirectory: 'static',
+    assetsPublicPath: '/vue-example-project/',  # <-- update here
+```
+### Dev Config Proxy Work-Around
+
+We also need to simulate the sub-folder when we run the dev server. Unfortunately we can't just update the `assetsPublicPath` here. So as a work-around we can just add another proxy rule: 
+
+_build/config/index.js_
+
+```js
+// ...
+
+dev: {
+  env: require('./dev.env'),
+  port: 8080,
+  autoOpenBrowser: true,
+  assetsSubDirectory: 'static',
+  assetsPublicPath: '/',
+  proxyTable: {
+    '/vue-example-project/*': {                    # <-- proxy rule added
+        target: 'http://localhost:[port]/',
+        pathRewrite: { '^/vue-example-project': '' },
+    },
+```
