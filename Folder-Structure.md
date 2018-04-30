@@ -3,7 +3,7 @@
 
 
 | Folder          | Description           |
-| -------------   |:---------------------:|
+| -------------   |:----------------------|
 | .vscode/        | This is where all your VS Code editor settings live for a project. These are discussed in detail in the VS Code section of this tutorial |
 | build/          | Where all the Webpack files live. |
 | config/         | The configuration settings for Webpack in each environment (dev, production, etc.).|
