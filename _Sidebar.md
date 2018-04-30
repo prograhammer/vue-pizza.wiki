@@ -11,5 +11,5 @@
   * [Configure](https://github.com/prograhammer/vue-example-project/wiki/ESLint#configure)
   * [Ignore File](https://github.com/prograhammer/vue-example-project/wiki/ESLint#ignore-file)
 * [Folder Structure](https://github.com/prograhammer/vue-example-project/wiki/Folder-Structure)
-  * [Breakdown of All Folders](https://github.com/prograhammer/vue-example-project/wiki/Folder-Structure#breakdown-of-all-folders)
+  * [Breakdown of All Folders](https://github.com/prograhammer/vue-example-project/wiki/Folder-Structure#breakdown-of-folders)
 
