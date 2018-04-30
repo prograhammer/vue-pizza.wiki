@@ -18,4 +18,37 @@
 | static/         | Any files that you don't need processed through Webpack.|
 | test/           | Unit and E2E test cases.|
 
-### 
+### Feature Folders
+
+In some projects you'll see a `pages/` folder and a `components/` folder. However, I suggest bringing these together and arranging vertically based on your business domain instead of horizontally by file type. You don't have to be perfect on your grouping at first, but over time you will adjust as your business domain matures. As it matures you will better organize and slice it. You end up with a project that is easier to split up into separate projects/teams if you feel the project has become too large and complex. Context switching can also be reduced since related files (related by business/what feature they support) live a little closer to each other.
+
+### Routing independent of features
+
+This type of structure lives individually from your routing. Your routes (external API) can change independently from your (internal API) business domain organized into feature folders.
+
+### Folders and files in kebab-case
+
+Since some operating systems don't have case-sensitive file naming, the kebab-case is used for all file names.
+
+### Router Base
+
+Update the base of your router:  
+
+_src/router/index.js_
+```js
+// ...
+
+/**
+* The Router instance containing all the routes for the application.
+*/
+const router = new Router({
+  base: '/vue-example-project',  # <-- update here
+  mode: 'history',
+  routes: routes.map(route => ({
+    name: route.name,
+    path: route.path,
+    component: route.component,
+    beforeEnter: route.isPublic ? null : guardRoute
+  }))
+})
+```
