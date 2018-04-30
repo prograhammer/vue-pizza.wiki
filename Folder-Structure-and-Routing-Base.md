@@ -55,6 +55,8 @@ const router = new Router({
 
 ### Build Config AssetsPublicPath
 
+_build/config/index.js_
+
 ```js
 // ...
 
