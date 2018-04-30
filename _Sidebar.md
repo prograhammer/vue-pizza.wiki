@@ -10,6 +10,6 @@
 * [ESLint](https://github.com/prograhammer/vue-example-project/wiki/ESLint)
   * [Configure](https://github.com/prograhammer/vue-example-project/wiki/ESLint#configure)
   * [Ignore File](https://github.com/prograhammer/vue-example-project/wiki/ESLint#ignore-file)
-* [Folder Structure](https://github.com/prograhammer/vue-example-project/wiki/Folder-Structure)
+* [Folder Structure and Routing Base](https://github.com/prograhammer/vue-example-project/wiki/Folder-Structure-and-Routing-Base)
   * [Breakdown of Folders](https://github.com/prograhammer/vue-example-project/wiki/Folder-Structure#breakdown-of-folders)
 
