@@ -22,7 +22,7 @@
 
 In some projects you'll see a `pages/` folder and a `components/` folder. However, I suggest bringing these together and arranging vertically based on your business domain instead of horizontally by file type. You don't have to be perfect on your grouping at first, but over time you will adjust as your business domain matures. As it matures you will better organize and slice it. You end up with a project that is easier to split up into separate projects/teams if you feel the project has become too large and complex. Context switching can also be reduced since related files (related by business/what feature they support) live a little closer to each other.
 
-### Routing independent of features
+### Routing Independent of Features
 
 This type of structure lives individually from your routing. Your routes (external API) can change independently from your (internal API) business domain organized into feature folders.
 
@@ -54,6 +54,8 @@ const router = new Router({
 ```
 
 ### Build Config AssetsPublicPath
+
+Update your build config's assetsPublicPath: 
 
 _build/config/index.js_
 
