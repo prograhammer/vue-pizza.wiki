@@ -1,6 +1,4 @@
-### Breakdown of All Folders
-
-
+### Breakdown of Folders
 
 | Folder          | Description           |
 | -------------   |:----------------------|
@@ -19,3 +17,5 @@
 | src/utils       | General shared utilities can go here. Anything specific to a feature should reside in the `src/features/` folder for it.|
 | static/         | Any files that you don't need processed through Webpack.|
 | test/           | Unit and E2E test cases.|
+
+### 
