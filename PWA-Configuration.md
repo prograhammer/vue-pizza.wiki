@@ -84,6 +84,7 @@ To take full advantage of a PWA (so that mobile devices will correctly consider 
 You can read how to set up SSL on your localhost nginx server here: [https://www.digitalocean.com/community/tutorials/how-to-create-a-self-signed-ssl-certificate-for-nginx-in-ubuntu-16-04](https://www.digitalocean.com/community/tutorials/how-to-create-a-self-signed-ssl-certificate-for-nginx-in-ubuntu-16-04).
 
 ### Github Pages HTTPS
+Github pages now offers HTTPS. You can read more here:
 https://blog.github.com/2018-05-01-github-pages-custom-domains-https/
 
 #### CloudFlare Free HTTPS 
