@@ -65,3 +65,115 @@ dev: {
         pathRewrite: { '^/vue-example-project': '' },
     },
 ```
+
+### Install VueRouter
+
+VueRouter was installed from the VueCli PWA template, however, if you want to install it manually you can with:
+
+```bash
+$ npm install vue-router --save-dev
+```
+
+### Setup Routing
+
+#### Router
+
+Let's create a file that will export a new Router instance and also setup a route guard for authenticated routes: 
+
+_src/http/router.js_ 
+
+```js
+import Vue from 'vue';
+import Router from 'vue-router';
+import routes from './routes';
+
+Vue.use(Router)
+
+/**
+* Guard the route from unauthorized users.
+*
+* @param  {Route}    to   The route we want to access.
+* @param  {Route}    from The route from which we are coming from.
+* @param  {Function} next Callback for passing a route to be called next.
+* @return {void}
+*/
+function guardRoute (to, from, next) {
+  // work-around to get to the Vuex store (as of Vue 2.0)
+  const auth = router.app.$options.store.state.auth
+
+  if (!auth.isLoggedIn) {
+    next({path: '/login', query: { redirect: to.fullPath }})
+  } else {
+    next()
+  }
+}
+
+/**
+* The Router instance containing all the routes for the application.
+*/
+const router = new Router({
+  base: '/vue-example-project',
+  mode: 'hash',
+  routes: routes.map(route => ({
+    name: route.name,
+    path: route.path,
+    component: route.component,
+    beforeEnter: route.isPublic ? null : guardRoute
+  }))
+})
+
+export default router 
+```
+
+#### Routes
+
+Now the routes:
+
+_src/http/routes.js_
+
+```js
+/**
+ * Every route becomes a chunk, loaded only when used.
+ * Reduces size of initial App load.
+ */
+const routes = [
+  {
+    name: 'login',
+    path: '/login',
+    component: () => import(/* webpackChunkName: "login" */ '@/features/login/main.vue'),
+    title: 'Login',
+    layout: 'NoAuthLayout',
+    isPublic: true
+  },
+  {
+    name: 'dashboard',
+    path: '/',
+    component: () => import(/* webpackChunkName: "dashboard" */ '@/features/dashboard/main.vue'),
+    title: 'Dashboard',
+    layout: 'DefaultLayout',
+    isPublic: false
+  },
+  {
+    name: 'account',
+    path: '/account',
+    component: () => import(/* webpackChunkName: "account" */ '@/features/account/main.vue'),
+    title: 'Account',
+    layout: 'DefaultLayout',
+    isPublic: false
+  }
+]
+```
+### Webpack 3 Chunk Naming
+
+With Webpack 3 we can give names to the chunks created from the routes: 
+
+_build/webpack.prod.conf.js_
+
+```js
+output: {
+  path: config.build.assetsRoot,
+  filename: utils.assetsPath('js/[name].[chunkhash].js'),
+  chunkFilename: utils.assetsPath('js/[name].[chunkhash].js')
+},
+```
+
