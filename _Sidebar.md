@@ -18,4 +18,4 @@
   * [Configure Site Root Subfolder](https://github.com/prograhammer/vue-example-project/wiki/Folder-Structure#Configure-Site-Root-Subfolder)
   * [Router Base](https://github.com/prograhammer/vue-example-project/wiki/Folder-Structure#Router-Base)
   * [Build Config AssetsPublicPath](https://github.com/prograhammer/vue-example-project/wiki/Folder-Structure#Build-Config-AssetPublicPath)
-  * [Dev Config Proxy Work Around](https://github.com/prograhammer/vue-example-project/wiki/Folder-Structure#Dev Config-Proxy-Work-Around)
+  * [Dev Config Proxy Work-Around](https://github.com/prograhammer/vue-example-project/wiki/Folder-Structure#Dev-Config-Proxy-Work-Around)
