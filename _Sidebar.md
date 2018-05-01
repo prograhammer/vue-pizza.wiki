@@ -22,6 +22,6 @@
   * [Webpack 3 Chunk Naming](https://github.com/prograhammer/vue-example-project/wiki/Routing#webpack-3-chunk-naming)
 * [PWA Configuration](https://github.com/prograhammer/vue-example-project/wiki/PWA-Configuration) 
   * [Understanding PWA](https://github.com/prograhammer/vue-example-project/wiki/PWA-Configuration#understanding-pwa)
-  * [Understanding PWA](https://github.com/prograhammer/vue-example-project/wiki/PWA-Configuration#manifest)
+  * [Manifest PWA](https://github.com/prograhammer/vue-example-project/wiki/PWA-Configuration#manifest)
   * [Understanding PWA](https://github.com/prograhammer/vue-example-project/wiki/PWA-Configuration#service-worker)
 
