@@ -17,4 +17,5 @@
   * [Files in Kebab Case](https://github.com/prograhammer/vue-example-project/wiki/Folder-Structure#Files-in-Kebab-Case)
 * [Routing](https://github.com/prograhammer/vue-example-project/wiki/Routing) 
   * [Configure Site Root Subfolder](https://github.com/prograhammer/vue-example-project/wiki/Routing#Configure-Site-Root-Subfolder)
+  * [Setup Routing](https://github.com/prograhammer/vue-example-project/wiki/Routing#Setup-Routing)
 
