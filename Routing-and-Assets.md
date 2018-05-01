@@ -1,3 +1,5 @@
+In this section of the tutorial we'll look at handling routing and using routes to reduce application load time.
+
 ### Router Base
 
 Update the base of your router:  
