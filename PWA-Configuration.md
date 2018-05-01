@@ -83,7 +83,7 @@ To take full advantage of a PWA (so that mobile devices will correctly consider 
 
 You can read how to set up SSL on your localhost nginx server here: [https://www.digitalocean.com/community/tutorials/how-to-create-a-self-signed-ssl-certificate-for-nginx-in-ubuntu-16-04](https://www.digitalocean.com/community/tutorials/how-to-create-a-self-signed-ssl-certificate-for-nginx-in-ubuntu-16-04).
 
-### Github Pages HTTPS
+#### Github Pages HTTPS
 Github pages now offers HTTPS. You can read more here:
 https://blog.github.com/2018-05-01-github-pages-custom-domains-https/
 
@@ -94,10 +94,24 @@ CloudFlare offers free HTTPS. Here are the steps you'll need to take:
 1. Make sure you setup your github.io (ie. `prograhammer.github.io`) to allow for your domain name (ie. `prograhammer.com`). You'll go to settings in your github.io repo and add www.your-domain.com (ie. `www.prograhammer.com`) there. You'll also need to add a file named `CNAME` that contains www.your-domain.com (ie. `www.prograhammer.com`).
 2. Sign up for free CloudFlare account for www.your-domain.com 
 3. Go to CloudFlare's DNS tab:  
-  -- Copy CloudFlare's nameservers and go to your registrar (where you purchased your-custom-domain) and add them there so your registrar will now point to CloudFlare's NameServers to resolve.  
-  -- Add a flat CNAME rule, for example: `CNAME * prograhammer.github.io`
+    - Copy CloudFlare's nameservers and go to your registrar (where you purchased your-custom-domain) and add them there so your registrar will now point to CloudFlare's NameServers to resolve.  
+    - Add a flat CNAME rule, for example: `CNAME * prograhammer.github.io`
 4. Make sure you have turned on SSL. See the section "Domain Summary" in the Overview tab. Make sure you have it set for `full`.
 5. Go to CloudFlare's Page Rules tab and add the rule `http://*.your-domain.com/*` with settings as `Always Use HTTPS`.  
 6. Wait for a few hours (up to 24) and then Github should pick it up and it should work.  
 7. Turn off CloudFlare caching temporarily by turning on "Dev" mode so you can see changes immediately reflected online.      
-          
+
+### Install Banners and Add to Home Screen
+
+You can read about install banners and "Add to Home Screen" here (includes notes on "testing" for them as well): https://developers.google.com/web/fundamentals/engage-and-retain/app-install-banners/  
+
+Basically, it's just a popup indication from the mobile device that allows users to more easily add your app to their homescreen (allows for shortcut and opens without a browser bar). The restrictions are: 
+
+- Has a web app manifest file with:
+  - a short_name (used on the home screen)
+  - a name (used in the banner)
+  - a 144x144 png icon (the icon declarations must include a mime type of image/png)
+  - a start_url that loads
+- Has a service worker registered on your site.
+- Is served over HTTPS (a requirement for using service worker).
+- Is visited at least twice, with at least five minutes between visits.          
