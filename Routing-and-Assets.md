@@ -1,6 +1,6 @@
 In this section of the tutorial we'll look at handling routing and using routes to reduce application load time.
 
-### Configure For Your Site's Root Subfolder
+### Configure Site Root Subfolder
 
 If you are viewing this app via the live demo on Github, you will notice the domain name and subfolder: https://www.prograhammer.com/vue-example-project. The "vue-example-project" part of the URL must be configured in a few places. You'll need to update these places with your own subfolder (or "/" if at the root of your domain name):
 
