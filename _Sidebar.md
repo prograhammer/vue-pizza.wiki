@@ -15,8 +15,6 @@
   * [Feature Folders](https://github.com/prograhammer/vue-example-project/wiki/Folder-Structure#feature-folders)
   * [Routing Independent of Features](https://github.com/prograhammer/vue-example-project/wiki/Folder-Structure#Routing-Independent-of-Features)
   * [Files in Kebab Case](https://github.com/prograhammer/vue-example-project/wiki/Folder-Structure#Files-in-Kebab-Case)
-  * [Configure Site Root Subfolder](https://github.com/prograhammer/vue-example-project/wiki/Folder-Structure#Configure-Site-Root-Subfolder)
 * [Routing and Assets](https://github.com/prograhammer/vue-example-project/wiki/Routing-and-Assets) 
-  * [Router Base](https://github.com/prograhammer/vue-example-project/wiki/Folder-Structure#Router-Base)
-  * [Build Config AssetsPublicPath](https://github.com/prograhammer/vue-example-project/wiki/Folder-Structure#Build-Config-AssetPublicPath)
-  * [Dev Config Proxy Work-Around](https://github.com/prograhammer/vue-example-project/wiki/Folder-Structure#Dev-Config-Proxy-Work-Around)
+  * [Configure Site Root Subfolder](https://github.com/prograhammer/vue-example-project/wiki/Folder-Structure#Configure-Site-Root-Subfolder)
+
