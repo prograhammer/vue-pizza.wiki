@@ -25,6 +25,6 @@
   * [Manifest](https://github.com/prograhammer/vue-example-project/wiki/PWA-Configuration#manifest)
   * [Service Worker](https://github.com/prograhammer/vue-example-project/wiki/PWA-Configuration#service-worker)
   * [The View Port](https://github.com/prograhammer/vue-example-project/wiki/PWA-Configuration#the-view-port)
-  * [HTTPS](https://github.com/prograhammer/vue-example-project/wiki/PWA-Configuration#https)
-
+  * [Setting up HTTPS](https://github.com/prograhammer/vue-example-project/wiki/PWA-Configuration#setting-up-https)
+  * [Install Banners and Add to Home Screen](https://github.com/prograhammer/vue-example-project/wiki/PWA-Configuration#install-banners-and-add-to-home-screen)
 
