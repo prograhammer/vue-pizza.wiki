@@ -1,6 +1,10 @@
 In this section of the tutorial we'll look at handling routing and using routes to reduce application load time.
 
-### Router Base
+### Configure For Your Site's Root Subfolder
+
+If you are viewing this app via the live demo on Github, you will notice the domain name and subfolder: https://www.prograhammer.com/vue-example-project. The "vue-example-project" part of the URL must be configured in a few places. You'll need to update these places with your own subfolder (or "/" if at the root of your domain name):
+
+#### Router Base
 
 Update the base of your router:  
 
@@ -23,7 +27,7 @@ const router = new Router({
 })
 ```
 
-### Build Config AssetsPublicPath
+#### Build Config AssetsPublicPath
 
 Update your build config's assetsPublicPath: 
 
@@ -40,7 +44,7 @@ module.exports = {
     assetsSubDirectory: 'static',
     assetsPublicPath: '/vue-example-project/',  # <-- update here
 ```
-### Dev Config Proxy Work-Around
+#### Dev Config Proxy Work-Around
 
 We also need to simulate the sub-folder when we run the dev server. Unfortunately we can't just update the `assetsPublicPath` here. So as a work-around we can just add another proxy rule: 
 
