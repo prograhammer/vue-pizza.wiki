@@ -51,7 +51,9 @@ vuetify)
   * [Install Axios HTTP Client](https://github.com/prograhammer/vue-example-project/wiki/Making-API-Requests#install-axios-http-client)
   * [Organizing Requests to Backend Server API](https://github.com/prograhammer/vue-example-project/wiki/Making-API-Requests#organizing-requests-to-backend-server-api)
   * [Proxy Api Calls in the Dev Server](https://github.com/prograhammer/vue-example-project/wiki/Making-API-Requests#proxy-api-calls-in-the-dev-server)
-  * [Proxy Api Calls in the Dev Server](https://github.com/prograhammer/vue-example-project/wiki/Making-API-Requests#proxy-api-calls-in-the-dev-server)
+* [Vuex](https://github.com/prograhammer/vue-example-project/wiki/Vuex) 
+  * [Install Vuex](https://github.com/prograhammer/vue-example-project/wiki/Vuex#install-vuex)
+  * [Mutations, Getters, and Actions](https://github.com/prograhammer/vue-example-project/wiki/Vuex#mutations-getters-and-actions)
 
 
 
