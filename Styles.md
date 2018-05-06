@@ -109,3 +109,78 @@ _HTML_
 ```
 
 #### Example With Stylus and Pug
+
+_Stylus_
+```stylus
+// The component (with project namespace "my-").
+.my-list
+    padding: 40px 0
+  background-color: white
+  color: black
+  
+  // A list variation. A dark list.	
+  &--dark
+    background-color: black
+  color: white
+  
+    // A list element.
+  &__item
+      text-align: center
+      height: 50px
+      
+      // A list item variation.
+      &--nav
+        cursor: pointer
+
+      // A list item variation, but one that is from a general set
+      // typically used by Javascript (ie. active, disabled, etc.).
+      // Demonstrates that BEM is a guide, not law.  
+    .my-active
+      cursor: auto
+      background-color: grey
+    
+    // Another list element (even though it's underneath .my-list__item)
+    &--avatar
+      border-radius: 50%
+```
+
+_Pug_  
+```pug
+// Pug template
+#app
+  .my-list.my-list--dark
+    .my-list__item.my-list--nav.my-active Home
+    .my-list__item.my-list--nav About
+    .my-list__item.my-list--nav Contact Us
+      img.my-list__avatar(src='/images/phone.png')
+```
+
+#### Don't do this
+
+_CSS_
+```css
+.nav .nav__list-item .btn--orange {
+  background-color: green;
+}
+```
+
+#### Prefer classes over generic HTML elements
+
+Take Bulma as an example, where nothing depends on the HTML element tag. This doesn't mean you can't or shouldn't use HTML elements, but frees you from that restriction.  It's perfectly fine to use elements in your template or even for selectors underneath scoping BEM classes (and sometimes you have to do to access vendor components):  
+
+_Stylus_
+```stylus
+.navbar
+  
+    &__hamburger
+    float: right
+    
+    i
+      font-size: 32px  
+``` 
+
+### Use BEM with Scoped in Vue Files
+To avoid collisions/confusion from vendor styles, your own global styles, or parent/children styles (or even other BEM components, see `/examples/login/login-page` and `/features/login/login-page`) in your Vue components, use BEM naming along with Vue-loader's scoped attribute: `&lt; style scoped &gt;`.  If you use BEM in both Vue components and also CSS-only components/elements, then you have full project consistency!
+
+> Without a naming methodology like BEM, you're more likely to name stuff in your Vue file that could collide with vendor CSS rules (or even your own global rules). Imagine a `.btn` in your Vue file's template. Who owns it? Maybe you prefix it, so you have `.my-btn` so you know it's yours. But is that one of your global generic button styles, or one specific to this component? So you rename it `.my-foo-btn`. Hmmm. Look familiar (cough...BEM...cough)?  
+
