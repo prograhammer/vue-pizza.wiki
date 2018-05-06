@@ -4,6 +4,9 @@ Before advancing on in this tutorial, it's important to understand the different
 
 Webpack evaluates modules only once, so your instance remains global and carries changes through from module to module. So if you create something like a `globals.js` and export an object of all your globals then you can `import './globals'` and read/write to these globals. You can import into one module, make changes to the object from a function and import into another module and read those changes in a function. Also remember the order things happen. Webpack will first take all the imports and load them up in order starting in your entry point `main.js`. Then it will execute `main.js`. So where you read/write to globals is important. Is it from the root scope of a module or in a function called later?
 
+> Note: If you want the instance to be new each time, then use an ES6 class. Traditionally in JS you would capitalize classes (as opposed to the lowercase for objects) like
+`import FooBar from './foo-bar' // <-- Usage: myFooBar = new FooBar()`
+
 ### DefinePlugin
 
 If you just want to use const with string values for your globals, then you can use Webpack's 
