@@ -42,4 +42,7 @@
   * [ProvidePlugin](https://github.com/prograhammer/vue-example-project/wiki/Understanding-Global#provideplugin)
   * [DefinePlugin](https://github.com/prograhammer/vue-example-project/wiki/Understanding-Global#defineplugin)
   * [The Global Window Object](https://github.com/prograhammer/vue-example-project/wiki/Understanding-Global#the-global-window-object)
+* [Vuetify Framework](https://github.com/prograhammer/vue-example-project/wiki/Vuetify-Framework) 
+  * [Install Vuetify](https://github.com/prograhammer/vue-example-project/wiki/Vuetify-Framework#install-vuetify)
+
 
