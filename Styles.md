@@ -41,6 +41,12 @@ Here's a breakdown of the Sass directory structure found in `src/styles/scss`:
 | _variables.scss | Add overrides for vendor variables here.  For new variables, use the Stylus folder instead. I've added some Buefy/Bulma variables already here. The underscore denotes that this file is a sub-module and would not be loaded directly at the project's entry point.|
 | _vendor.scss    | Load up your vendor SCSS files here, in the order you want them.  Here's where we load up Buefy/Bulma styles.|
 
+### Stylus Folder Structure
+
+Stylus is the syntax of the future.  Even though this project depends on packages still using SCSS, we can go forward in our own work by using Stylus. Typically I will take the variables in `_variables.scss` that are important to me and create equivalents in Stylus. This is a bit redundant but it does create a nice bounded context for you. If vendor Sass variables change, your Stylus files don't need immediate updating since they don't directly depend on the Sass variables.  Whenever you cross a bridge to newer/improved technology there's usually extra crossover code involved.  
+
+Here's a breakdown of the Stylus directory structure found in `src/styles/stylus`:
+
 | File                       | Description           |
 | ---------------------------|:----------------------|
 | utils/utils.styl           | Entry point for the folder. Contains all files we need to load before any other styles are loaded (preprocessor utilities and variables). We'll also import this into every Vue component.|
@@ -55,3 +61,51 @@ Here's a breakdown of the Sass directory structure found in `src/styles/scss`:
 | components/components.styl | Entry point for the folder. Contains all files we need for CSS-only components (Vue component styles are placed directly into the `.vue` files). A card or panel might be an example of a component.|
 | elements/elements.styl     | Entry point for the folder. Contains all the files we need for CSS-only elements. A link or a button might be an example of an element.|
 | vendor/vendor.styl         | Entry point file that contains all the style imports from vendor packages.|
+
+Collect all your Stylus files and arranges them in the correct loading order you want.  
+(For example, variables would be loaded first): 
+
+_src/styles/stylus/main.styl_
+
+```stylus
+@import 'utils'
+@import 'vendor'
+@import 'base'
+@import 'elements'
+@import 'components'         
+```
+Finally, bring these files into your main project entry point:  
+
+```js
+require('./styles/scss/main.scss')
+require('./styles/stylus/main.styl')
+```
+
+### BEM Methodology
+
+Read up on BEM. Or just read [this](https://css-tricks.com/bem-101/') and [this](https://www.smashingmagazine.com/2016/06/battling-bem-extended-edition-common-problems-and-how-to-avoid-them/').
+
+This is BEM
+
+_CSS_
+```css
+/* Block component */
+.btn {}
+
+/* Element that depends upon the block */ 
+.btn__price {}
+
+/* Modifier that changes the style of the block */
+.btn--orange {} 
+.btn--big {}
+```
+
+_HTML_
+```html
+<a class="btn btn--big btn--orange" href="http://css-tricks.com">
+  <span class="btn__price">$9.99</span>
+  <span class="btn__text">Subscribe</span>
+</a>
+```
+
+#### Example With Stylus and Pug
