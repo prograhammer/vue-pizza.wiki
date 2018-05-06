@@ -7,28 +7,6 @@ Webpack evaluates modules only once, so your instance remains global and carries
 > Note: If you want the instance to be new each time, then use an ES6 class. Traditionally in JS you would capitalize classes (as opposed to the lowercase for objects) like
 `import FooBar from './foo-bar' // <-- Usage: myFooBar = new FooBar()`
 
-### DefinePlugin
-
-If you just want to use const with string values for your globals, then you can use Webpack's 
-[DefinePlugin](https://webpack.js.org/plugins/define-plugin/'). Add this plugin to your list of Webpack plugins:  
-
-```js
-new webpack.DefinePlugin({
-  PRODUCTION: JSON.stringify(true),
-  VERSION: JSON.stringify("5fa3b9"),
-  BROWSER_SUPPORTS_HTML5: true,
-  TWO: "1+1",
-  "typeof window": JSON.stringify("object")
-})
-```
-
-Use it like:  
-
-```js
-console.log("Running App version " + VERSION);
-if(!BROWSER_SUPPORTS_HTML5) require("html5shiv");
-```
-
 ### ProvidePlugin
 
 Here's how you can do it using 
@@ -94,6 +72,28 @@ module.exports = {
 Now just call `utils.sayHello()` in any js file and it should work. Make sure you restart your dev-server if you are using that with Webpack.  
 
 > Note: Don't forget to tell your linter about the global, so it won't complain. See section on ESLint.
+
+### DefinePlugin
+
+If you just want to use const with string values for your globals, then you can use Webpack's 
+[DefinePlugin](https://webpack.js.org/plugins/define-plugin/'). Add this plugin to your list of Webpack plugins:  
+
+```js
+new webpack.DefinePlugin({
+  PRODUCTION: JSON.stringify(true),
+  VERSION: JSON.stringify("5fa3b9"),
+  BROWSER_SUPPORTS_HTML5: true,
+  TWO: "1+1",
+  "typeof window": JSON.stringify("object")
+})
+```
+
+Use it like:  
+
+```js
+console.log("Running App version " + VERSION);
+if(!BROWSER_SUPPORTS_HTML5) require("html5shiv");
+```
 
 ### The Global Window Object
 
