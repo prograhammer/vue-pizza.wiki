@@ -46,7 +46,7 @@
   * [Install Vuetify](https://github.com/prograhammer/vue-example-project/wiki/Vuetify-Framework#install-vuetify)
 * [Entry and Polyfills](https://github.com/prograhammer/vue-example-project/wiki/Entry-and-Polyfills) 
   * [What is in the Main Entry?](https://github.com/prograhammer/vue-example-project/wiki/Entry-and-Polyfills#what-is-in-the-main-entry)
-* [Making-API-Requests](https://github.com/prograhammer/vue-example-project/wiki/Making-API-Requests) 
+* [Making API Requests](https://github.com/prograhammer/vue-example-project/wiki/Making-API-Requests) 
   * [Install Axios HTTP Client](https://github.com/prograhammer/vue-example-project/wiki/Making-API-Requests#install-axios-http-client)
   * [Organizing Requests to Backend Server API](https://github.com/prograhammer/vue-example-project/wiki/Making-API-Requests#organizing-requests-to-backend-server-api)
   * [Proxy Api Calls in the Dev Server](https://github.com/prograhammer/vue-example-project/wiki/Making-API-Requests#proxy-api-calls-in-the-dev-server)
