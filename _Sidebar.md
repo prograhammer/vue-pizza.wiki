@@ -53,6 +53,9 @@
 * [Vuex](https://github.com/prograhammer/vue-example-project/wiki/Vuex) 
   * [Install Vuex](https://github.com/prograhammer/vue-example-project/wiki/Vuex#install-vuex)
   * [Mutations, Getters, and Actions](https://github.com/prograhammer/vue-example-project/wiki/Vuex#mutations-getters-and-actions)
+* [Authentication](https://github.com/prograhammer/vue-example-project/wiki/Authentication)
+* [Testing](https://github.com/prograhammer/vue-example-project/wiki/Testing)
+* [Dev Tools](https://github.com/prograhammer/vue-example-project/wiki/Dev-Tools) 
 
 
 
