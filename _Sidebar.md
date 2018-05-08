@@ -52,6 +52,7 @@
   * [Proxy Api Calls in the Dev Server](https://github.com/prograhammer/vue-example-project/wiki/Making-API-Requests#proxy-api-calls-in-the-dev-server)
 * [Vuex](https://github.com/prograhammer/vue-example-project/wiki/Vuex) 
   * [Install Vuex](https://github.com/prograhammer/vue-example-project/wiki/Vuex#install-vuex)
+  * [Install vuex-router-sync](https://github.com/prograhammer/vue-example-project/wiki/Vuex#install-vuex-router-sync)
   * [Mutations, Getters, and Actions](https://github.com/prograhammer/vue-example-project/wiki/Vuex#mutations-getters-and-actions)
 * [Authentication](https://github.com/prograhammer/vue-example-project/wiki/Authentication)
 * [Testing](https://github.com/prograhammer/vue-example-project/wiki/Testing)
