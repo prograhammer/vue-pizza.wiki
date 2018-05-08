@@ -29,6 +29,7 @@
   * [Webpack 3 Chunk Naming](https://github.com/prograhammer/vue-example-project/wiki/Routing#webpack-3-chunk-naming)
 * [Styles](https://github.com/prograhammer/vue-example-project/wiki/Styles) 
   * [Install Sass and Stylus](https://github.com/prograhammer/vue-example-project/wiki/Styles#install-sass-and-stylus)
+  * [Stylus Extension for VSCode](https://github.com/prograhammer/vue-example-project/wiki/Styles#stylus-extension-for-vscode)
   * [Load Variables and Functions to All Components](https://github.com/prograhammer/vue-example-project/wiki/Styles#load-variables-and-functions-to-all-components)
   * [Overriding Styles in Vendor Components](https://github.com/prograhammer/vue-example-project/wiki/Styles#overriding-styles-in-vendor-components)
   * [Sass Folder Structure](https://github.com/prograhammer/vue-example-project/wiki/Styles#sass-folder-structure)
