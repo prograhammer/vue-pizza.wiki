@@ -8,6 +8,15 @@ Let's setup the state of our central data storage. We'll want some state to be a
 $ npm install vuex --save-dev
 ```
 
+### Install vuex-router-sync
+
+Vuex-router-sync will help us get the current routing information from the store:
+
+```bash
+$ npm install vuex-router-sync
+```
+### State
+
 _src/vuex/state.js_
 
 ```js
