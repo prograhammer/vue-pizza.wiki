@@ -10,14 +10,14 @@ Here's what you'll enter on the prompts:
 
 ```
 ? Project name vue-example-project
-? Project short name: fewer than 12 characters to not be truncated on homescreens (default: same as name) vue-example
+? Project short name: vue-example
 ? Project description: A Vue.js project
 ? Author: David Graham <prograhammer@gmail.com>
 ? Vue build: runtime only
 ? Install vue-router? Yes
 ? Use ESLint to lint your code? Yes
 ? Pick an ESLint preset: Standard
-? Setup unit tests with Karma + Mocha? Yes
+? Setup unit tests with Karma + Mocha? No (we will use Jest instead)
 ? Setup e2e tests with Nightwatch? Yes
 ```
 
