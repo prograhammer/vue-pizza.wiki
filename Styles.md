@@ -42,41 +42,40 @@ Here's a breakdown of the Sass directory structure found in `src/styles/scss`:
 
 | File            | Description           |
 | -------------   |:----------------------|
-| _variables.scss | Add overrides for vendor variables here.  For new variables, use the Stylus folder instead. I've added some Buefy/Bulma variables already here. The underscore denotes that this file is a sub-module and would not be loaded directly at the project's entry point.|
-| _vendor.scss    | Load up your vendor SCSS files here, in the order you want them.  Here's where we load up Buefy/Bulma styles.|
+| _variables.scss | Add sass variables here.  For new variables, use the Stylus folder instead. The underscore denotes that this file is a sub-module and would not be loaded directly at the project's entry point.|
+| _vendor.scss    | Load up your vendor sass files here, in the order you want them.|
+| main.scss       | Your entry point for sass files to be loaded in the order you need. |
 
 ### Stylus Folder Structure
 
 Stylus is the syntax of the future.  Even though this project depends on packages still using SCSS, we can go forward in our own work by using Stylus. Typically I will take the variables in `_variables.scss` that are important to me and create equivalents in Stylus. This is a bit redundant but it does create a nice bounded context for you. If vendor Sass variables change, your Stylus files don't need immediate updating since they don't directly depend on the Sass variables.  Whenever you cross a bridge to newer/improved technology there's usually extra crossover code involved.  
 
-Here's a breakdown of the Stylus directory structure found in `src/styles/stylus`:
+Here's a breakdown of the Stylus directory structure found in `src/styles/stylus`. We will follow [ITCSS layering](https://www.xfive.co/blog/itcss-scalable-maintainable-css-architecture/):
 
-| File                       | Description           |
+| Folder                     | Description           |
 | ---------------------------|:----------------------|
-| utils/utils.styl           | Entry point for the folder. Contains all files we need to load before any other styles are loaded (preprocessor utilities and variables). We'll also import this into every Vue component.|
-| utils/variables.styl       | Variables (ie. theming).|
-| utils/functions.styl       | Functions.|
-| utils/mixins.styl          | Mixins.|
-| base/base.styl             | Entry point for the folder. Contains all the files for normalizing across browsers, generic HTML tag styling, resets, etc.|
-| base/generic.styl          | Any rules you want to set for generic HTML tags. Since we're using Bulma in this project, this is mostly taken care of here.|
-| base/helpers.styl          | Put helper classes here. Add anything you want to add that Bulma doesn't offer. Remember to prefix our own helpers so we can know which is which throughout our app.|
-| base/reset.styl            | Browser normalization here. Add anything you want to build on top of Bulmas reset.|
-| base/transitions.styl      | Just a place you can put all your transitions.|
-| components/components.styl | Entry point for the folder. Contains all files we need for CSS-only components (Vue component styles are placed directly into the `.vue` files). A card or panel might be an example of a component.|
-| elements/elements.styl     | Entry point for the folder. Contains all the files we need for CSS-only elements. A link or a button might be an example of an element.|
-| vendor/vendor.styl         | Entry point file that contains all the style imports from vendor packages.|
+| 1-settings                 | Used with our stylus preprocessor and contain font, colors definitions, etc. variables. We'll also automatically import this into every Vue component.|
+| 2-tools                    | Globally used mixins and functions (we'll automatically import into every Vue component). It’s important not to output any CSS in these first 2 layers.|
+| 3-generic                  | Reset and/or normalize styles, box-sizing definition, etc. This is the first layer which generates actual CSS. |
+| 4-elements                 | Styling for bare HTML elements (like H1, A, etc.). These come with default styling from the browser so we can redefine them here. |
+| 5-objects                  | Class-based selectors which define undecorated design patterns, for example media object known from OOCSS |
+| 6-components               | This is where we can create CSS-only components. The majority of our work for styling components will go inside the Vue component file, but some components may be CSS-only and can be added here.|
+| 7-utils                    | Utilities and helper classes with ability to override anything which goes before in the triangle, eg. hide helper class. |
 
-Collect all your Stylus files and arranges them in the correct loading order you want.  
-(For example, variables would be loaded first): 
+> Note: You may need to add a `/vendor` folder to some of these folders for working with vendor styles. Be careful to add them in the order you need.
+
+Collect all your Stylus files and arranges them in the correct loading order:  
 
 _src/styles/stylus/main.styl_
 
 ```stylus
-@import 'utils'
-@import 'vendor'
-@import 'base'
-@import 'elements'
-@import 'components'         
+@import '1-settings'
+@import '2-tools'
+@import '3-generic'
+@import '4-elements'
+@import '5-objects'
+@import '6-components'
+@import '7-utils'       
 ```
 Finally, bring these files into your main project entry point:  
 
