@@ -8,6 +8,10 @@ Let's install Sass (for working with Vendors) and Stylus (for cleaner syntax in 
 $ npm install sass-loader node-sass stylus stylus-loader --save-dev 	
 ```
 
+### Stylus Extension for VSCode
+
+If you look in your `.vscode/extensions.json` file we already added the extension as a recommended extension for this project. Make sure you've installed that extension for VSCode to get stylus syntax highlighting.
+
 ### Load Variables and Functions to All Components
 
 It's [not well documented](https://github.com/shama/stylus-loader#using-nib-with-stylus) but you can load your Stylus variables/functions/mixins to all Vue components easily. (Because we aren't loading any actual styles here, we won't have any files unnecessarily exported in our final CSS multiple times). Update the following `stylus` and `styl` properties in the `return` statement here: 
