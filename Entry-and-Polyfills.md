@@ -51,5 +51,11 @@ new Vue({
 
 ### Polyfills
 
-Under construction...
+Let's install [a polyfill for URLSearchParams](https://github.com/WebReflection/url-search-params) and override the global for it to act as a polyfill:
+
+```bash
+$ npm install url-search-params --save-dev
+```
+
+
 
