@@ -1,7 +1,7 @@
 ### Install Pug
 
 ```bash
-$ npm install pug@2.0.0-rc.4 pug-loader --save-dev
+$ npm install pug pug-loader --save-dev
 ```
 
 > You can find a handy Chrome extension that let's you select html then right-click and copy as Jade/Pug.  I also found this online tool:  
