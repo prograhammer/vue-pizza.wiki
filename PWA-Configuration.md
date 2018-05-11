@@ -114,4 +114,6 @@ Basically, it's just a popup indication from the mobile device that allows users
   - a start_url that loads
 - Has a service worker registered on your site.
 - Is served over HTTPS (a requirement for using service worker).
-- Is visited at least twice, with at least five minutes between visits.          
+- Is visited at least twice, with at least five minutes between visits.      
+
+<a href="https://github.com/prograhammer/vue-example-project/wiki/PWA-Configuration"><img src="http://www.clker.com/cliparts/8/8/h/G/d/W/next-page-button-md.png" width="100"></a>    
