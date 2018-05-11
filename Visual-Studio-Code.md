@@ -59,4 +59,4 @@ In `settings.json` you'll notice this:
 
 However, sometimes you need to jump to a package in your node_modules folder or search for a file there. You can do this with another extension: [Search Node Modules](https://marketplace.visualstudio.com/items?itemName=jasonnutter.search-node-modules). This has already been added to the recommended extensions file `extensions.json` as mentioned earlier. After you have it installed, to use it simple hit `ctrl+shift+p` then type to search for the package "search node_modules" and hit enter (or use the default shortcut of `ctrl+n` followed by `ctrl+k`). The first search is for the package name and then after that another box appears to search for any files/folders within.
 
-<a href="https://github.com/prograhammer/vue-example-project/wiki/Visual-Studio-Code"><img src="http://www.clker.com/cliparts/8/8/h/G/d/W/next-page-button-md.png" width="100"></a>
+<a href="https://github.com/prograhammer/vue-example-project/wiki/ESLint"><img src="http://www.clker.com/cliparts/8/8/h/G/d/W/next-page-button-md.png" width="100"></a>
