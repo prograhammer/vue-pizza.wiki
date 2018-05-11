@@ -16,3 +16,5 @@ $ sudo apt-get install -y build-essential
 ```
 
 > Update: It looks like NPM 6.0 is out! Update it with: `sudo npm i -g npm`
+
+<a href="https://github.com/prograhammer/vue-example-project/wiki/Vue-Cli"><img src="http://www.clker.com/cliparts/8/8/h/G/d/W/next-page-button-md.png" width="100"></a>
