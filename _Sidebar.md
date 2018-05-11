@@ -38,7 +38,7 @@
   * [Use BEM with Scoped in Vue Files](https://github.com/prograhammer/vue-example-project/wiki/Styles#use-bem-with-scoped-in-vue-files)
 * [Pug](https://github.com/prograhammer/vue-example-project/wiki/Pug) 
   * [Install Pug](https://github.com/prograhammer/vue-example-project/wiki/Pug#install-pug)
-* [Understanding Global](https://github.com/prograhammer/vue-example-project/wiki/Pug) 
+* [Understanding Global](https://github.com/prograhammer/vue-example-project/wiki/Understanding-Global) 
   * [Webpack Evaluates Modules Only Once](https://github.com/prograhammer/vue-example-project/wiki/Understanding-Global#webpack-evaluates-modules-only-once)
   * [ProvidePlugin](https://github.com/prograhammer/vue-example-project/wiki/Understanding-Global#provideplugin)
   * [DefinePlugin](https://github.com/prograhammer/vue-example-project/wiki/Understanding-Global#defineplugin)
