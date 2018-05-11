@@ -1,7 +1,8 @@
 ### Configure
 
-The `.eslint.js` file holds the configuration for the linter. Most projects I've seen prefer the [Standard preset](https://standardjs.com) (a.k.a. the one without semi-colons) so I selected that for this project (from the Vue-cli). 
+The `.eslintrc.js` file holds the configuration for the linter. Most projects I've seen prefer the [Standard preset](https://standardjs.com) (a.k.a. the one without semi-colons) so I selected that for this project (from the Vue-cli). 
 
+_eslintrc.js_
 ```js
 // http://eslint.org/docs/user-guide/configuring
 
