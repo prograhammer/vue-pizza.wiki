@@ -8,4 +8,4 @@ Vuetify is my favorite choice for Vue. It follows Google's Material Design speci
 $ npm install vuetify --save-dev
 ```
 
-More documentation coming... (under construction)...
+<a href="https://github.com/prograhammer/vue-example-project/wiki/Vuex"><img src="http://www.clker.com/cliparts/8/8/h/G/d/W/next-page-button-md.png" width="100"></a>  
