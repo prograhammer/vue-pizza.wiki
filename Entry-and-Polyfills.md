@@ -57,5 +57,5 @@ Let's install [a polyfill for URLSearchParams](https://github.com/WebReflection/
 $ npm install url-search-params --save-dev
 ```
 
-
+<a href="https://github.com/prograhammer/vue-example-project/wiki/Making-API-Requests"><img src="http://www.clker.com/cliparts/8/8/h/G/d/W/next-page-button-md.png" width="100"></a>  
 
