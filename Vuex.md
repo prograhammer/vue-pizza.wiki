@@ -220,3 +220,4 @@ const store = new Vuex.Store({
 */
 export default store
 ```
+<a href="https://github.com/prograhammer/vue-example-project/wiki/Entry-and-Polyfills"><img src="http://www.clker.com/cliparts/8/8/h/G/d/W/next-page-button-md.png" width="100"></a>  
