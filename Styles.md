@@ -185,5 +185,6 @@ _Stylus_
 ### Use BEM with Scoped in Vue Files
 To avoid collisions/confusion from vendor styles, your own global styles, or parent/children styles (or even other BEM components, see `/examples/login/login-page` and `/features/login/login-page`) in your Vue components, use BEM naming along with Vue-loader's scoped attribute: `&lt; style scoped &gt;`.  If you use BEM in both Vue components and also CSS-only components/elements, then you have full project consistency!
 
-> Without a naming methodology like BEM, you're more likely to name stuff in your Vue file that could collide with vendor CSS rules (or even your own global rules). Imagine a `.btn` in your Vue file's template. Who owns it? Maybe you prefix it, so you have `.my-btn` so you know it's yours. But is that one of your global generic button styles, or one specific to this component? So you rename it `.my-foo-btn`. Hmmm. Look familiar (cough...BEM...cough)?  
+> Without a naming methodology like BEM, you're more likely to name stuff in your Vue file that could collide with vendor CSS rules (or even your own global rules). Imagine a `.btn` in your Vue file's template. Who owns it? Maybe you prefix it, so you have `.my-btn` so you know it's yours. But is that one of your global generic button styles, or one specific to this component? So you rename it `.my-foo-btn`. Look familiar? That's BEM.
 
+<a href="https://github.com/prograhammer/vue-example-project/wiki/Pug"><img src="http://www.clker.com/cliparts/8/8/h/G/d/W/next-page-button-md.png" width="100"></a>  
