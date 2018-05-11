@@ -109,3 +109,4 @@ You could also use Node's global object which Webpack
 ```js
 global.Promise = Bluebird
 ```
+<a href="https://github.com/prograhammer/vue-example-project/wiki/Vuetify-Framework"><img src="http://www.clker.com/cliparts/8/8/h/G/d/W/next-page-button-md.png" width="100"></a>  
