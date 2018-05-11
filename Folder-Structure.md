@@ -29,3 +29,5 @@ This type of structure lives individually from your routing. Your routes (extern
 ### Folders and files in kebab-case
 
 Since some operating systems don't have case-sensitive file naming, the kebab-case is used for all file names.
+
+<a href="https://github.com/prograhammer/vue-example-project/wiki/Folder-Structure"><img src="http://www.clker.com/cliparts/8/8/h/G/d/W/next-page-button-md.png" width="100"></a>
