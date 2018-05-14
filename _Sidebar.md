@@ -27,7 +27,7 @@
   * [Install VueRouter](https://github.com/prograhammer/vue-example-project/wiki/Routing#install-vuerouter)
   * [Setup Routing](https://github.com/prograhammer/vue-example-project/wiki/Routing#setup-routing)
   * [Webpack 3 Chunk Naming](https://github.com/prograhammer/vue-example-project/wiki/Routing#webpack-3-chunk-naming)
-* [HTTP-Requests](https://github.com/prograhammer/vue-example-project/wiki/HTTP-Requests) 
+* [HTTP Requests](https://github.com/prograhammer/vue-example-project/wiki/HTTP-Requests) 
   * [Install Axios HTTP Client](https://github.com/prograhammer/vue-example-project/wiki/HTTP-Requests#install-axios-http-client)
   * [Organizing Requests to Backend Server API](https://github.com/prograhammer/vue-example-project/wiki/HTTP-Requests#organizing-requests-to-backend-server-api)
   * [Proxy Api Calls in the Dev Server](https://github.com/prograhammer/vue-example-project/wiki/HTTP-Requests#proxy-api-calls-in-the-dev-server)
