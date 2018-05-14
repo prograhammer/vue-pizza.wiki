@@ -46,6 +46,7 @@ exports.cssLoaders = function (options) {
   }
 }
 ```
+> Note: Be careful to only put variables or functions here. If you put a large set of styles here you will find Webpack will take longer to build initially and on hot-reload. An alternative is setting an alias `'stylus': resolve('src/styles/stylus')` and then import settings directly into the components you need them: `@import '~stylus/1-settings/1-settings.styl'`.  
 
 ### Overriding Styles in Vendor Components
 
