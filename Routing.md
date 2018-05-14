@@ -60,7 +60,7 @@ dev: {
   assetsSubDirectory: 'static',
   assetsPublicPath: '/',
   proxyTable: {
-    '/vue-example-project/*': {                        // <-- update here
+    '/vue-example-project*': {                         // <-- update here
         target: 'http://localhost:[port]/',
         pathRewrite: { '^/vue-example-project': '' },  // <-- update here
     },
