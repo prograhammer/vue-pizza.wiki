@@ -2,7 +2,7 @@ In this section of the tutorial we'll look at handling routing and using routes 
 
 ### Configure Site Root Subfolder
 
-If you are viewing this app via the live demo on Github, you will notice the domain name and subfolder: https://www.prograhammer.com/vue-example-project. The "app" part of the URL must be configured in a few places. You'll need to update these places with your own subfolder (or "/" if at the root of your domain name):
+If you are viewing this app via the live demo on Github, you will notice the domain name and subfolder: https://www.prograhammer.com/vue-example-project. The "vue-example-project" part of the URL must be configured in a few places. You'll need to update these places with your own subfolder (or "/" if at the root of your domain name):
 
 #### Router Base
 
@@ -16,7 +16,7 @@ _src/router/index.js_
 * The Router instance containing all the routes for the application.
 */
 const router = new Router({
-  base: '/app',                // <-- update here
+  base: '/vue-example-project',             // <-- update here
   mode: 'history',
   routes: routes.map(route => ({
     name: route.name,
@@ -42,7 +42,7 @@ module.exports = {
     index: path.resolve(__dirname, '../dist/index.html'),
     assetsRoot: path.resolve(__dirname, '../dist'),
     assetsSubDirectory: 'static',
-    assetsPublicPath: '/app/',       // <-- update here
+    assetsPublicPath: '/vue-example-project/',    // <-- update here
 ```
 #### Dev Config Proxy Work-Around
 
@@ -60,9 +60,9 @@ dev: {
   assetsSubDirectory: 'static',
   assetsPublicPath: '/',
   proxyTable: {
-    '/app/*': {                             // <-- update here
+    '/vue-example-project/*': {                        // <-- update here
         target: 'http://localhost:[port]/',
-        pathRewrite: { '^/app': '' },       // <-- update here
+        pathRewrite: { '^/vue-example-project': '' },  // <-- update here
     },
 ```
 
