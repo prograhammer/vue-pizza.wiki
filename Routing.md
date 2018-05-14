@@ -16,7 +16,7 @@ _src/router/index.js_
 * The Router instance containing all the routes for the application.
 */
 const router = new Router({
-  base: '/app',  # <-- update here
+  base: '/app',                // <-- update here
   mode: 'history',
   routes: routes.map(route => ({
     name: route.name,
@@ -42,7 +42,7 @@ module.exports = {
     index: path.resolve(__dirname, '../dist/index.html'),
     assetsRoot: path.resolve(__dirname, '../dist'),
     assetsSubDirectory: 'static',
-    assetsPublicPath: '/app/',  # <-- update here
+    assetsPublicPath: '/app/',       // <-- update here
 ```
 #### Dev Config Proxy Work-Around
 
@@ -60,9 +60,9 @@ dev: {
   assetsSubDirectory: 'static',
   assetsPublicPath: '/',
   proxyTable: {
-    '/app/*': {                            # <-- proxy rule added
+    '/app/*': {                             // <-- update here
         target: 'http://localhost:[port]/',
-        pathRewrite: { '^/vue-example-project': '' },
+        pathRewrite: { '^/app': '' },       // <-- update here
     },
 ```
 
