@@ -49,6 +49,8 @@
   * [The Global Window Object](https://github.com/prograhammer/vue-example-project/wiki/Understanding-Global#the-global-window-object)
 * [Vuetify Framework](https://github.com/prograhammer/vue-example-project/wiki/Vuetify-Framework) 
   * [Install Vuetify](https://github.com/prograhammer/vue-example-project/wiki/Vuetify-Framework#install-vuetify)
+  * [Theme Colors](https://github.com/prograhammer/vue-example-project/wiki/Vuetify-Framework#theme-colors)
+  * [Vuetify Styles](https://github.com/prograhammer/vue-example-project/wiki/Vuetify-Framework#vuetify-styles)
 * [Vuex](https://github.com/prograhammer/vue-example-project/wiki/Vuex) 
   * [Install Vuex](https://github.com/prograhammer/vue-example-project/wiki/Vuex#install-vuex)
   * [Install vuex-router-sync](https://github.com/prograhammer/vue-example-project/wiki/Vuex#install-vuex-router-sync)
