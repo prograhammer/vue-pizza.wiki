@@ -4,6 +4,7 @@ In this section of the tutorial we'll look at the main entry point for the app a
 
 The main entry point for the application:  
 
+_main.js_
 ```js
 import Vue from 'vue'
 import store from './store'
