@@ -1,21 +1,21 @@
-In this section of the tutorial we'll look at the main entry point for the app...
+In this section of the tutorial we'll look at the main entry point for the app and talk about polyfills...
 
-### What is in the Main Entry?
+### Main Entry
 
 The main entry point for the application:  
 
 ```js
 import Vue from 'vue'
-import router from './router'
-import store from './vuex'
+import store from './store'
 import { sync } from 'vuex-router-sync'
-import http from './http'
+import { http, router } from './http'
 import auth from './auth'
-import Buefy from 'buefy'
+import Vuetify from 'vuetify'
 import URLSearchParams from 'url-search-params'
 import App from './app'
-import MainNav from './features/common/main/nav'
-import MainFooter from './features/common/main/footer'
+import Loading from './components/loading'
+import Appbar from './components/app-bar'
+import Appfooter from './components/app-footer'
 
 Vue.config.productionTip = false
 
@@ -29,16 +29,23 @@ sync(store, router)
 Vue.use(http)
 Vue.use(auth)
 
-// Buefy/Bulma UI Framework.
-Vue.use(Buefy)
+// Vuetify
+Vue.use(Vuetify, {
+  theme: {
+    primary: '#21CE99',
+    secondary: '#D81B60',
+    accent: '#805441'
+  }
+})
 
 // Styles
 require('./styles/scss/main.scss')
 require('./styles/stylus/main.styl')
 
 // Global Components
-Vue.component('main-nav', MainNav)
-Vue.component('main-footer', MainFooter)
+Vue.component('loading', Loading)
+Vue.component('Appbar', Appbar)
+Vue.component('Appfooter', Appfooter)
 
 /* eslint-disable no-new */
 new Vue({
@@ -56,6 +63,16 @@ Let's install [a polyfill for URLSearchParams](https://github.com/WebReflection/
 ```bash
 $ npm install url-search-params --save-dev
 ```
+
+In our `main.js` we simply replace the global (browser environment):
+
+_main.js_
+```js
+// ...
+
+// Polyfills
+global.URLSearchParams = URLSearchParams
+``` 
 
 <a href="https://github.com/prograhammer/vue-example-project/wiki/Making-API-Requests"><img src="http://www.clker.com/cliparts/8/8/h/G/d/W/next-page-button-md.png" width="100"></a>  
 
