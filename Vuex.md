@@ -116,6 +116,24 @@ You'll notice we are typically using `actions` for everything. We use `mutations
 
 You can visit the **Auth** section of this wiki to learn more about the auth storage module.
 
+Now add the module to Vuex from our index file:
+
+_src/store/index.js_
+```js
+import Vue from 'vue'
+import Vuex from 'vuex'
+import auth from '@/auth/store'
+import common from './common'
+import localStoragePlugin from './plugins'
+
+Vue.use(Vuex)
+
+export default new Vuex.Store({
+  modules: { common, auth },
+  plugins: [localStoragePlugin]
+})
+```
+
 ### Plugins
 
 We'll want some state to be available across browser tabs (and when the app is closed/reopened) so let's sync this state with LocalStorage. When the app bootstraps, we want to first check in the browser's localStorage and retrieve all of our previously stored data (we don't need to keep all data from Vuex synced to LocalStorage, but certain data we may want preserved). This syncing can be accomplished using `plugins`:
