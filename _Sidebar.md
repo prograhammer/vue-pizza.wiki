@@ -64,6 +64,10 @@
   * [Main Entry](https://github.com/prograhammer/vue-example-project/wiki/Entry-and-Polyfills#main-entry)
   * [Polyfills](https://github.com/prograhammer/vue-example-project/wiki/Entry-and-Polyfills#polyfills)
 * [Authentication](https://github.com/prograhammer/vue-example-project/wiki/Authentication)
+  * [Setup](https://github.com/prograhammer/vue-example-project/wiki/Authentication#setup)
+  * [OAuth](https://github.com/prograhammer/vue-example-project/wiki/Authentication#oauth)
+  * [Store Module](https://github.com/prograhammer/vue-example-project/wiki/Authentication#store-module)
+  * [Helpers](https://github.com/prograhammer/vue-example-project/wiki/Authentication#helpers)
 * [Testing](https://github.com/prograhammer/vue-example-project/wiki/Testing)
 * [Dev Tools](https://github.com/prograhammer/vue-example-project/wiki/Dev-Tools) 
 
