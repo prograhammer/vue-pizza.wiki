@@ -74,6 +74,7 @@
   * [Helpers](https://github.com/prograhammer/vue-example-project/wiki/Authentication#helpers)
 * [Testing](https://github.com/prograhammer/vue-example-project/wiki/Testing)
 * [Dev Tools](https://github.com/prograhammer/vue-example-project/wiki/Dev-Tools) 
-
+* [Production Environment](https://github.com/prograhammer/vue-example-project/wiki/Production)
+  * [Setup](https://github.com/prograhammer/vue-example-project/wiki/Production-Environment#setup)
 
 
