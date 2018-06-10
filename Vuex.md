@@ -118,31 +118,20 @@ You can visit the **Auth** section of this wiki to learn more about the auth sto
 
 ### Plugins
 
-We'll want some state to be available across browser tabs (and when the app is closed/reopened) so let's sync this state with LocalStorage. When the app bootstraps, we want to first check in the browser's localStorage and retrieve all of our previously stored data. This syncing can be accomplished using `plugins`. Check out the plugin in our index file (you can move the plugin to its own file for a cleaner approach if you prefer):
+We'll want some state to be available across browser tabs (and when the app is closed/reopened) so let's sync this state with LocalStorage. When the app bootstraps, we want to first check in the browser's localStorage and retrieve all of our previously stored data (we don't need to keep all data from Vuex synced to LocalStorage, but certain data we may want preserved). This syncing can be accomplished using `plugins`:
 
-_src/store/index.js_
+_src/store/plugins.js_
 ```js
 import Vue from 'vue'
 import Vuex from 'vuex'
 import auth from '@/auth/store'
-import common from './common'
+import * as constants from '@/constants'
 
 Vue.use(Vuex)
 
-/**
- * Key for local storage.
- *
- * Set the key to use in local storage to hold persistant data. If logged in,
- * you can see this key by going to Chrome > dev tools > application tab,
- * then choosing "Local Storage" and "http://localhost:8080".
- *
- * @type {string}
- */
-const STORAGE_KEY = 'vue-pizza'
-
 // Sync with local storage.
-if (localStorage.getItem(STORAGE_KEY)) {
-  const syncedState = JSON.parse(localStorage.getItem(STORAGE_KEY))
+if (localStorage.getItem(constants.STORAGE_KEY)) {
+  const syncedState = JSON.parse(localStorage.getItem(constants.STORAGE_KEY))
   auth.state = syncedState.auth ? Object.assign(auth.state, syncedState.auth) : auth.state
 }
 
@@ -151,18 +140,15 @@ const localStoragePlugin = store => {
   store.subscribe((mutation, state) => {
     const syncedData = { auth: state.auth }
 
-    localStorage.setItem(STORAGE_KEY, JSON.stringify(syncedData))
+    localStorage.setItem(constants.STORAGE_KEY, JSON.stringify(syncedData))
 
     if (mutation.type === 'common/clear') {
-      localStorage.removeItem(STORAGE_KEY)
+      localStorage.removeItem(constants.STORAGE_KEY)
     }
   })
 }
 
-export default new Vuex.Store({
-  modules: { common, auth },
-  plugins: [localStoragePlugin]
-})
+export { localStoragePlugin }
 ```
 
 <a href="https://github.com/prograhammer/vue-example-project/wiki/Entry-and-Polyfills"><img src="http://www.clker.com/cliparts/8/8/h/G/d/W/next-page-button-md.png" width="100"></a>  
