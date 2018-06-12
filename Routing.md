@@ -42,7 +42,7 @@ module.exports = {
     index: path.resolve(__dirname, '../dist/index.html'),
     assetsRoot: path.resolve(__dirname, '../dist'),
     assetsSubDirectory: 'static',
-    assetsPublicPath: '/vue-example-project/',    // <-- update here
+    assetsPublicPath: '/app/',    // <-- update here
 ```
 #### Dev Config Proxy Work-Around
 
