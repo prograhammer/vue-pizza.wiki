@@ -8,7 +8,7 @@ If you are viewing this app via the live demo on Github, you will notice the dom
 
 Update the base of your router:  
 
-_src/router/index.js_
+_src/http/router.js_
 ```js
 // ...
 
