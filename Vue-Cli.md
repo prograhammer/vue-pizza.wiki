@@ -2,15 +2,15 @@
 
 ```bash
 $ sudo npm install -g vue-cli  # Install vue-cli globally.
-$ vue init pwa vue-example-project # Init a project based on PWA template.
+$ vue init pwa vue-pizza # Init a project based on PWA template.
 ```
 > Note: If you've already installed the cli before and when you init a new project you get the message: `A newer version of vue-cli is available`, then ctrl+c at the prompt and then: `sudo npm install vue-cli -g` to update (re-install) vue-cli to the latest version.
 
 Here's what you'll enter on the prompts:
 
 ```
-? Project name vue-example-project
-? Project short name: vue-example
+? Project name vue-pizza
+? Project short name: Vue Pizza
 ? Project description: A Vue.js project
 ? Author: David Graham <prograhammer@gmail.com>
 ? Vue build: runtime only
@@ -24,7 +24,7 @@ Here's what you'll enter on the prompts:
 Then install the packages:
 
 ```
-$ cd vue-example-project
+$ cd vue-pizza
 $ npm install
 ```
-<a href="https://github.com/prograhammer/vue-example-project/wiki/Visual-Studio-Code"><img src="http://www.clker.com/cliparts/8/8/h/G/d/W/next-page-button-md.png" width="100"></a>
+<a href="https://github.com/prograhammer/vue-pizza/wiki/Visual-Studio-Code"><img src="http://www.clker.com/cliparts/8/8/h/G/d/W/next-page-button-md.png" width="100"></a>
