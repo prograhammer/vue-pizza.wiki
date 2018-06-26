@@ -75,5 +75,5 @@ _main.js_
 global.URLSearchParams = URLSearchParams
 ``` 
 
-<a href="https://github.com/prograhammer/vue-example-project/wiki/Making-API-Requests"><img src="http://www.clker.com/cliparts/8/8/h/G/d/W/next-page-button-md.png" width="100"></a>  
+<a href="https://github.com/prograhammer/vue-pizza/wiki/Making-API-Requests"><img src="http://www.clker.com/cliparts/8/8/h/G/d/W/next-page-button-md.png" width="100"></a>  
 
