@@ -1,4 +1,4 @@
-## Welcome to the vue-example-project wiki!
+## Welcome to the Vue Pizza Wiki!
 
 > **Note: This wiki is for the `dev branch` currently being developed.**
 
