@@ -169,4 +169,4 @@ const localStoragePlugin = store => {
 export { localStoragePlugin }
 ```
 
-<a href="https://github.com/prograhammer/vue-pizza/wiki/Entry-and-Polyfills"><img src="http://www.clker.com/cliparts/8/8/h/G/d/W/next-page-button-md.png" width="100"></a>  
+<a href="https://github.com/prograhammer/vue-pizza/wiki/Layouts"><img src="http://www.clker.com/cliparts/8/8/h/G/d/W/next-page-button-md.png" width="100"></a>  
