@@ -2,7 +2,7 @@ In this section of the tutorial we'll look at handling routing and using routes 
 
 ### Configure Site Root Subfolder
 
-If you are viewing this app via the live demo on Github, you will notice the domain name and subfolder: https://www.prograhammer.com/vue-example-project. The "vue-example-project" part of the URL must be configured in a few places. You'll need to update these places with your own subfolder (or "/" if at the root of your domain name):
+If you are viewing this app via the live demo on Github, you will notice the domain name and subfolder: https://vue.pizza/app. The "/app" part of the URL must be configured in a few places. You'll need to update these places with your own subfolder (or "/" if at the root of your domain name):
 
 #### Router Base
 
@@ -16,7 +16,7 @@ _src/http/router.js_
 * The Router instance containing all the routes for the application.
 */
 const router = new Router({
-  base: '/vue-example-project',             // <-- update here
+  base: '/app',             // <-- update here
   mode: 'history',
   routes: routes.map(route => ({
     name: route.name,
@@ -43,27 +43,6 @@ module.exports = {
     assetsRoot: path.resolve(__dirname, '../dist'),
     assetsSubDirectory: 'static',
     assetsPublicPath: '/app/',    // <-- update here
-```
-#### Dev Config Proxy Work-Around
-
-We also need to simulate the sub-folder when we run the dev server. Unfortunately we can't just update the `assetsPublicPath` here. So as a work-around we can just add another proxy rule: 
-
-_build/config/index.js_
-
-```js
-// ...
-
-dev: {
-  env: require('./dev.env'),
-  port: 8080,
-  autoOpenBrowser: true,
-  assetsSubDirectory: 'static',
-  assetsPublicPath: '/',
-  proxyTable: {
-    '/vue-example-project*': {                         // <-- update here
-        target: 'http://localhost:[port]/',
-        pathRewrite: { '^/vue-example-project': '' },  // <-- update here
-    },
 ```
 
 ### Install VueRouter
@@ -112,7 +91,7 @@ function guardRoute (to, from, next) {
 * The Router instance containing all the routes for the application.
 */
 const router = new Router({
-  base: '/vue-example-project',
+  base: '/app',
   mode: 'hash',
   routes: routes.map(route => ({
     name: route.name,
@@ -177,4 +156,4 @@ output: {
 },
 ```
 
-<a href="https://github.com/prograhammer/vue-example-project/wiki/Styles"><img src="http://www.clker.com/cliparts/8/8/h/G/d/W/next-page-button-md.png" width="100"></a>   
+<a href="https://github.com/prograhammer/vue-pizza/wiki/Styles"><img src="http://www.clker.com/cliparts/8/8/h/G/d/W/next-page-button-md.png" width="100"></a>   
