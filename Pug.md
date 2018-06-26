@@ -66,4 +66,4 @@ Now compare with the same example, but using Pug's markup:
     a.card-footer-item(href="#") Delete
 ```
 
-<a href="https://github.com/prograhammer/vue-example-project/wiki/Understanding-Global"><img src="http://www.clker.com/cliparts/8/8/h/G/d/W/next-page-button-md.png" width="100"></a>  
+<a href="https://github.com/prograhammer/vue-pizza/wiki/Understanding-Global"><img src="http://www.clker.com/cliparts/8/8/h/G/d/W/next-page-button-md.png" width="100"></a>  
