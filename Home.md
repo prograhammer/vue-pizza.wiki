@@ -1,7 +1,5 @@
 ## Welcome to the Vue Pizza Wiki!
 
-> **Note: This wiki is for the `dev branch` currently being developed.**
-
 The following project aims to provide a scalable, production-ready example and wiki (to fully explain each part of the project):
 
 - **The Latest in Vue.js & Webpack**, started from the official PWA template (we build up from that template).
@@ -11,4 +9,4 @@ The following project aims to provide a scalable, production-ready example and w
 - **Clean**. Organized structure for growing complexity, parts well covered in this wiki, latest tooling such as Pug/Stylus/TypeScript, and more.
 - **Editor Configuration**. Get set up with Visual Studio Code (works in Windows/Mac/Linux).
 - **Security**. OAuth2, Cookies and CSRF protection.
-- **UI Framework Included**. Uses the Vuetify Material Design framework (with notes on alternatives like Twitter Bootstrap).
+- **UI Framework Included**. Uses the Vuetify Material Design framework.
