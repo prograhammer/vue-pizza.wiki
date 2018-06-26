@@ -52,7 +52,7 @@ $ npm install eslint-plugin-vue --save-dev
 
 #### Visual Studio Code
 
-Make sure you have added the [ESLint extension for VS Code](https://marketplace.visualstudio.com/items?itemName=dbaeumer.vscode-eslint). You also need to add Vue to the `eslint.validate` setting in your `.vscode/settings.json` file. See the [Visual Studio Code page](https://github.com/prograhammer/vue-example-project/wiki/Visual-Studio-Code) of this wiki for more info.
+Make sure you have added the [ESLint extension for VS Code](https://marketplace.visualstudio.com/items?itemName=dbaeumer.vscode-eslint). You also need to add Vue to the `eslint.validate` setting in your `.vscode/settings.json` file. See the [Visual Studio Code page](https://github.com/prograhammer/vue-pizza/wiki/Visual-Studio-Code) of this wiki for more info.
 
 ### Ignore File
 
@@ -62,4 +62,4 @@ You can tell ESLint to [ignore specific files and directories](http://eslint.org
 build/*.js
 config/*.js
 ```
-<a href="https://github.com/prograhammer/vue-example-project/wiki/Folder-Structure"><img src="http://www.clker.com/cliparts/8/8/h/G/d/W/next-page-button-md.png" width="100"></a>
+<a href="https://github.com/prograhammer/vue-pizza/wiki/Folder-Structure"><img src="http://www.clker.com/cliparts/8/8/h/G/d/W/next-page-button-md.png" width="100"></a>
