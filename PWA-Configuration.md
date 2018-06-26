@@ -18,25 +18,24 @@ _static/manifest.json_
 
 ```json
 {
-  "name": "vue-example-project",
-  "short_name": "example",
+  "name": "vue-pizza",
+  "short_name": "Vue Pizza",
   "icons": [
     {
-      "src": "/vue-example-project/static/img/icons/android-chrome-192x192.png",
+      "src": "/app/static/img/icons/android-chrome-192x192.png",
       "sizes": "192x192",
       "type": "image/png"
     },
     {
-      "src": "/vue-example-project/static/img/icons/android-chrome-512x512.png",
+      "src": "/app/static/img/icons/android-chrome-512x512.png",
       "sizes": "512x512",
       "type": "image/png"
     }
   ],
-  "start_url": "/vue-example-project/",
-  "scope": "/vue-example-project/",
+  "start_url": "/app/index.html",
   "display": "standalone",
   "background_color": "#000000",
-  "theme_color": "#00d1b2"
+  "theme_color": "#4DBA87"
 }
 ```
 
@@ -55,7 +54,7 @@ _build/webpack.prod.conf.js_
 
     // service worker caching
     new SWPrecacheWebpackPlugin({
-      cacheId: 'vue-example-project',   // <-- Update this id for your app.
+      cacheId: 'vue-pizza',   // <-- Update this id for your app.
       filename: 'service-worker.js',
       staticFileGlobs: ['dist/**/*.{js,html,css}'],
       minify: true,
@@ -116,4 +115,4 @@ Basically, it's just a popup indication from the mobile device that allows users
 - Is served over HTTPS (a requirement for using service worker).
 - Is visited at least twice, with at least five minutes between visits.      
 
-<a href="https://github.com/prograhammer/vue-example-project/wiki/Routing"><img src="http://www.clker.com/cliparts/8/8/h/G/d/W/next-page-button-md.png" width="100"></a>    
+<a href="https://github.com/prograhammer/vue-pizza/wiki/Routing"><img src="http://www.clker.com/cliparts/8/8/h/G/d/W/next-page-button-md.png" width="100"></a>    
