@@ -106,6 +106,8 @@ dev:  {
 
 ### Proxy Api Calls in Nginx Production Server
 
-If you are using nginx on your production server, you can reverse proxy using the following configuration:  
+If you are using nginx on your production server, you can reverse proxy using the following configuration (to avoid CORS and to hide all backend endpoints):  
 
 (under construction)
+
+<a href="https://github.com/prograhammer/vue-pizza/wiki/Styles"><img src="http://www.clker.com/cliparts/8/8/h/G/d/W/next-page-button-md.png" width="100"></a>
