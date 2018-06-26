@@ -1,1 +1,3 @@
 In this section of the tutorial we'll look at tools for debugging and profiling in the browser...
+
+<a href="https://github.com/prograhammer/vue-pizza/wiki/Production-Environment"><img src="http://www.clker.com/cliparts/8/8/h/G/d/W/next-page-button-md.png" width="100"></a>  
