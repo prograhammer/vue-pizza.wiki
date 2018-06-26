@@ -60,4 +60,4 @@ _src/styles/stylus/6-components/vendor.styl_
 All the styles then are loaded eventually in `main.js`. See the **Styles** section of the wiki for more information.
 
 
-<a href="https://github.com/prograhammer/vue-example-project/wiki/Vuex"><img src="http://www.clker.com/cliparts/8/8/h/G/d/W/next-page-button-md.png" width="100"></a>  
+<a href="https://github.com/prograhammer/vue-pizza/wiki/Vuex"><img src="http://www.clker.com/cliparts/8/8/h/G/d/W/next-page-button-md.png" width="100"></a>  
